@@ -1371,6 +1371,7 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [RestoSignals](https://github.com/paperandbeyond23-gif/restosignals-mcp) - Claude Code plugin and Agent Skill for the hosted RestoSignals MCP server: find US restaurants and bars 1-6 months before they open, scored from public liquor-license, food-permit and business filings, with owner contact (free API key).
 - [rewe-shopping](https://github.com/StardawnAI/german-grocery-plugins) - Codex and Claude Code skills plugin to shop REWE in Germany for pickup: offers, basket, earliest slot, recipes; orders only after confirmation.
 - [riskdebt](https://github.com/oriebalzyuot96/riskdebt) - Offline security scanner CLI in Go, Node.js and Python that flags leaked secrets, compromised or unpinned dependencies, end-of-life runtimes, risky AI-agent and MCP configs, and unsafe GitHub Actions workflows, each with a fix and CWE/OWASP tags. <!-- platform: standalone -->
+- [RobotTraining.jobs](https://github.com/founden-bot/robot-training-jobs-open-data) - MCP server: search 1,100+ live robotics engineer, ROS 2, Isaac Sim/MuJoCo simulation, VLA, teleoperation, AV/drone, and remote AI-training specialist roles ($40 to $200/hr) plus daily pay benchmarks across 92 employers via a keyless Streamable HTTP endpoint (`https://robottraining.jobs/api/mcp`), Claude Code plugin, and Gemini CLI extension.
 - [ru-text](https://github.com/talkstream/ru-text) - Russian text quality — ~1,044 rules for typography, info-style, editorial, UX writing, and business correspondence.
 - [RunAPI MCP Server](https://github.com/runapi-ai/mcp) - MCP server for AI image generation, AI video generation, AI music creation, text-to-speech, prompt search, and model discovery.
 - [Rust Reverse Engineering](https://github.com/jingjing2222/rust-reverse-engineering-skill) - Reverse engineer Rust binaries and libraries: triage targets, demangle symbols, recover crate namespaces, and map panic, unwind, async, and FFI paths.
@@ -1499,7 +1500,6 @@ Individually installable Agent Skills collections, rather than one client-specif
 - [Zero Slop](https://github.com/manavmishra/ZeroSlop) - Say no to AI slop: a human-in-the-loop learning agentic workflow skill that scores text 0-100 for AI slop and rewrites it tastefully, with a standard-library Python scorer that has zero dependencies and runs offline.
 - [Zolva](https://github.com/zolvaagent/zolva) - MCP server: read-only, no-key Streamable HTTP access to Zolva's paper trading agents on Robinhood Chain, with their hourly buy, sell and hold decisions and reasons, plus stock token and crypto prices.
 - [Zotero Research Tools](https://github.com/summer521521/Zotero_Research_plugin) - Connects Codex to Zotero Desktop for local-library search, citation export, collection and tag inspection, and research workflow support.
-
 ### Grok Plugins
 
 xAI Grok Build plugins can bundle skills, commands, agents, hooks, MCP servers,
